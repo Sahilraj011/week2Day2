@@ -1,6 +1,7 @@
 # week2Day2
 leetcode
-#question 1
+
+    #question 1
 class Solution {
     public int lengthOfLongestSubstring(String s) {
         int n=s.length();
@@ -19,7 +20,7 @@ class Solution {
     }        
 }
 
-    //question 2
+    #question 2
 class Solution {
     public boolean checkInclusion(String s1, String s2) {
         if (s1.length() > s2.length()) return false;
